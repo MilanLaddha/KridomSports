@@ -1,5 +1,5 @@
 # Kridomsports: sports equipment e-commerce (India, INR, Razorpay)
-
+ 
 Next.js 15 (App Router) · TypeScript strict · Tailwind CSS 3 · Prisma 6 + PostgreSQL · Auth.js v5 · Razorpay · Supabase Storage · Vitest · Playwright.
 
 > **Honest status:** this repository was generated without network access. Nothing has been installed, compiled, migrated or run end to end yet. Only the pure business logic (pricing, coupons, order state machine, permissions, money, WhatsApp links, signature checks) was executed, with a stand-in test runner. Expect to fix a few type or runtime errors on first `npm run typecheck` / `npm run build`. See **Verification status** at the bottom.
@@ -157,5 +157,6 @@ Read `docs/09-implementation-notes.md` for where the code deliberately differs f
 
 ## Remaining work (known gaps)
 Customer address book and saved addresses · wishlist page shows items but has no bulk actions · CSV export of orders/products · customer privacy masking for support role · two-factor auth for admins · automatic refund of "extra payment" cases · cart drawer · Postgres full-text search · automated accessibility scan (axe) in e2e · real photography and policy copy · GST invoice generation.
-#   K r i d o m S p o r t s  
+#   K r i d o m S p o r t s 
+ 
  
